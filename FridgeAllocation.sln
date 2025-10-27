@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FridgeAllocation.UI", "FridgeAllocation.UI\FridgeAllocation.UI.csproj", "{D2362ACC-9FCA-4968-A96D-85E67DE25983}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FridgeAllocation.Data", "FridgeAllocation.Data\FridgeAllocation.Data.csproj", "{1813E165-34C1-46F2-81DC-2BAD208FB7BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2362ACC-9FCA-4968-A96D-85E67DE25983}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2362ACC-9FCA-4968-A96D-85E67DE25983}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2362ACC-9FCA-4968-A96D-85E67DE25983}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2362ACC-9FCA-4968-A96D-85E67DE25983}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1813E165-34C1-46F2-81DC-2BAD208FB7BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1813E165-34C1-46F2-81DC-2BAD208FB7BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1813E165-34C1-46F2-81DC-2BAD208FB7BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1813E165-34C1-46F2-81DC-2BAD208FB7BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45EBE96D-2ECE-4C86-A361-8FA439580579}
+	EndGlobalSection
+EndGlobal
